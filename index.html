@@ -315,11 +315,22 @@
 
         /* Responsive */
         @media (max-width: 480px) {
-            body { padding: 16px 3vw; }
-            .container {
-                padding: clamp(12px, 2vh, 20px) clamp(15px, 3vw, 25px);
-                border-radius: 18px;
-            }
+            body { padding: 10px 3vw; }
+            .container { padding: 14px clamp(14px, 3.5vw, 22px); border-radius: 18px; }
+            .logo { margin-bottom: 8px; }
+            .logo img { height: 46px; }
+            .promo { flex-direction: row; gap: 10px; padding: 6px 16px; margin-bottom: 10px; }
+            .promo-label { font-size: 11px; letter-spacing: 3px; }
+            .promo-value { font-size: 17px; }
+            .subtitle { margin-bottom: 10px; }
+            .social-links { gap: 8px; }
+            .social-link { padding: 8px 14px; font-size: 15px; }
+            .social-icon { width: 26px; height: 26px; margin-right: 12px; }
+            .social-handle { font-size: 12px; margin-top: 1px; }
+            .footer { margin-top: 10px; padding-top: 8px; }
+            .thanks { font-size: 13px; margin-bottom: 4px; }
+            .share { font-size: 11px; padding: 6px 10px; margin-bottom: 6px; }
+            .footer-text { font-size: 11px; }
         }
 
         @media (max-height: 700px) {
